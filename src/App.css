@@ -1,0 +1,105 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #e8f0f7;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+    color: #1d3557;
+}
+
+.dashboard-container {
+    width: 90%;
+    margin: auto;
+    padding-top: 30px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.summary-boxes {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.summary-item {
+    flex: 1;
+    margin: 0 10px;
+    background: #f6f9fc;
+    padding: 18px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    border-left: 6px solid #457b9d;
+}
+
+.add-task-section input,
+.add-task-section select {
+    padding: 10px;
+    width: 250px;
+    border-radius: 6px;
+    border: 1px solid #b0c4de;
+    font-size: 15px;
+}
+
+.btn-add {
+    background: #1d3557;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn-add:hover {
+    background: #16324f;
+}
+
+.table-task {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.table-task th {
+    background: #457b9d;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 16px;
+}
+
+.table-task td {
+    padding: 12px;
+    border-bottom: 1px solid #d8e3e7;
+}
+
+.btn-delete {
+    background: #e63946;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    background: #c62832;
+}
+
+.section-title {
+    margin-top: 40px;
+    margin-bottom: 15px;
+    color: #1d3557;
+    font-size: 24px;
+}
